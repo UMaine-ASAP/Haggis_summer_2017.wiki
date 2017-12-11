@@ -1,0 +1,17 @@
+* assignmentViewer.js
+* bargraph.js
+* chckboxManager.js
+* classCreation.js
+* criteriaCreator.js
+* currentActionfixer.js
+* draganddrop.js
+* evaluationmanager.js
+* formScaler.js
+* HotJumper.js
+* index.php
+* livesearch.js
+* popup.js
+* randomCode.js
+* toggleTab.js
+* userCreation.js
+* viewSwitch.js
