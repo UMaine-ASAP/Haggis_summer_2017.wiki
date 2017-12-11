@@ -1,0 +1,13 @@
+* /assignment
+* /class
+* /criteria
+* /event
+* /group
+* /mobile
+* /modules
+* /pages
+* /project
+* /user
+* index.php
+* layout.php
+* mobilelayout.php
