@@ -1,0 +1,17 @@
+* assignment.php
+* content.php
+* course.php
+* criteria.php
+* emailnotification.php
+* evaluate.php
+* event.php
+* eventProject.php
+* eventUser.php
+* group.php
+* index.php
+* klass.php
+* part.php
+* project.php
+* projectUser.php
+* user.php
+* userFunctionAccess.php
