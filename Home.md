@@ -6,7 +6,7 @@ the following tutorial was used as a base template for a php implementation:
 
 * [/controllers](https://github.com/UMaine-ASAP/Haggis_summer_2017/wiki/-Controllers)
 * [/css](https://github.com/UMaine-ASAP/Haggis_summer_2017/wiki/-css) 
-* [/java](https://github.com/UMaine-ASAP/Haggis_summer_2017/wiki/-java) 
+* [/js](https://github.com/UMaine-ASAP/Haggis_summer_2017/wiki/-js) 
 * [/models](https://github.com/UMaine-ASAP/Haggis_summer_2017/wiki/-models)
 * [/vendor](https://github.com/UMaine-ASAP/Haggis_summer_2017/wiki/vendor)
 * [/views](https://github.com/UMaine-ASAP/Haggis_summer_2017/wiki/views)
