@@ -1,6 +1,8 @@
+AssignmentController
+* listAssignments()
+* * test 
 
-* assignment_controller.php
-** listAssignments()
+
 * class_controller.php
 * course.php
 * evaluate_controller.php
