@@ -1,6 +1,6 @@
 
 * assignment_controller.php
-**listAssignments()
+** listAssignments()
 * class_controller.php
 * course.php
 * evaluate_controller.php
