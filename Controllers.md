@@ -1,6 +1,6 @@
 AssignmentController
 * listAssignments()
-* * test 
+ * test 
 
 
 * class_controller.php
